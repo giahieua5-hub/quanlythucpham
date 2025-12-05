@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý sản phẩm</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>🍀 Admin Panel</h2>
+    <a href="admin-dashboard.html">Dashboard</a>
+    <a href="admin-products.html" class="active">Quản lý sản phẩm</a>
+    <a href="admin-orders.html">Quản lý đơn hàng</a>
+    <a href="admin-users.html">Quản lý khách hàng</a>
+    <a href="#" id="logoutBtn">Đăng xuất</a>
+</div>
+
+<div class="content">
+    <h1>Quản lý sản phẩm</h1>
+
+    <button id="btnAddProduct" class="btn-primary">+ Thêm sản phẩm</button>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Tên SP</th>
+                <th>Giá</th>
+                <th>Loại</th>
+                <th>Hình ảnh</th>
+                <th>Hành động</th>
+            </tr>
+        </thead>
+        <tbody id="productTableBody"></tbody>
+    </table>
+
+</div>
+
+<script src="../../Controllers/admin/AdminProductsController.js"></script>
+</body>
+</html>
